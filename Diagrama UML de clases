@@ -1,0 +1,53 @@
++----------------------+
+|        Item          |
++----------------------+
+| - Id: int            |
+| - Name: string       |
+| - Description: string|
+| - Weight: double     |
+| - Value: int         |
++----------------------+
+| + ShowInfo(): void   |
+| + Use(c: Character): void |
++----------------------+
+           ^
+           |
+  -------------------------
+  |           |           |
+  |           |           |
++-----------+ +----------+ +-----------+
+|  Weapon   | |  Armor   | |  Potion   |
++-----------+ +----------+ +-----------+
+| - Damage  | | - Defense| | - HealAmount |
+| - WeaponType| | - ArmorType|           |
++-----------+ +----------+ +-----------+
+| + ShowInfo()| | + ShowInfo()| | + ShowInfo()|
+| + Use(c)    | | + Use(c)    | | + Use(c)    |
++-----------+ +----------+ +-----------+
+
++---------------------------+
+|        Inventory          |
++---------------------------+
+| - items: List<Item>       |
++---------------------------+
+| + AddItem(item): void     |
+| + RemoveItem(id): bool    |
+| + ShowItems(): void       |
+| + GetItemById(id): Item   |
++---------------------------+
+
++------------------------------+
+|         Character            |
++------------------------------+
+| - Name: string               |
+| - Health: int                |
+| - MaxHealth: int             |
+| - EquippedWeapon: Weapon     |
+| - EquippedArmor: Armor       |
+| - Inventory: Inventory       |
++------------------------------+
+| + ShowStatus(): void         |
+| + Heal(amount): void         |
+| + EquipWeapon(w): void       |
+| + EquipArmor(a): void        |
++------------------------------+
